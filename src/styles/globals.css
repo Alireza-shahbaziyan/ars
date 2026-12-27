@@ -1,0 +1,242 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------ */
+/*  Design tokens — Minimalist Swiss Editorial / Brutalist Typography  */
+/* ------------------------------------------------------------------ */
+
+@theme {
+  --color-paper: #ffffff;
+  --color-ink: #0a0a0a;
+  --color-muted: #6f6f6f;
+  --color-faint: #9a9a9a;
+  --color-rule: #e6e6e6;
+  --color-rule-strong: #cfcfcf;
+}
+
+:root {
+  --font-display: var(--font-inter-tight), "Helvetica Neue", Arial, sans-serif;
+  --font-body: var(--font-inter), "Helvetica Neue", Arial, sans-serif;
+  --display-tracking: -0.035em;
+  --display-leading: 0.9;
+  --body-leading: 1.75;
+  --label-tracking: 0.22em;
+}
+
+/* Persian typography — Vazirmatn, no uppercase, relaxed tracking */
+html[lang="fa"] {
+  --font-display: var(--font-vazirmatn), Tahoma, sans-serif;
+  --font-body: var(--font-vazirmatn), Tahoma, sans-serif;
+  --display-tracking: -0.012em;
+  --display-leading: 1.12;
+  --body-leading: 1.95;
+  --label-tracking: 0.03em;
+}
+
+/* ------------------------------------------------------------------ */
+/*  Base                                                               */
+/* ------------------------------------------------------------------ */
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  line-height: var(--body-leading);
+  text-rendering: optimizeLegibility;
+}
+
+[id] {
+  scroll-margin-top: 6.5rem;
+}
+
+::selection {
+  background: var(--color-ink);
+  color: var(--color-paper);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 3px;
+}
+
+a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.28em;
+}
+
+/* ------------------------------------------------------------------ */
+/*  Type scale                                                         */
+/* ------------------------------------------------------------------ */
+
+.display {
+  font-family: var(--font-display);
+  letter-spacing: var(--display-tracking);
+  line-height: var(--display-leading);
+  font-weight: 700;
+  text-wrap: balance;
+}
+
+.display-hero {
+  font-size: clamp(2.5rem, 12.5vw, 12.5rem);
+  font-weight: 800;
+  line-height: var(--display-leading);
+}
+
+.display-title {
+  font-size: clamp(2.15rem, 5.4vw, 4.6rem);
+}
+
+.display-cta {
+  font-size: clamp(2.6rem, 8.5vw, 7.5rem);
+  font-weight: 800;
+}
+
+.display-name {
+  font-size: clamp(2.4rem, 8vw, 7rem);
+  font-weight: 800;
+}
+
+.display-sub {
+  font-size: clamp(1.35rem, 2.4vw, 2.15rem);
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+}
+
+.label {
+  font-family: var(--font-body);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: var(--label-tracking);
+  text-transform: uppercase;
+  line-height: 1.4;
+}
+
+html[lang="fa"] .label {
+  font-size: 0.75rem;
+}
+
+.body-lg {
+  font-size: clamp(1.05rem, 1.35vw, 1.3rem);
+  line-height: var(--body-leading);
+}
+
+/* ------------------------------------------------------------------ */
+/*  Editorial grid helpers                                             */
+/* ------------------------------------------------------------------ */
+
+.section-pad {
+  padding-block: clamp(4.5rem, 9vw, 8.5rem);
+}
+
+.hairline {
+  border: 0;
+  border-top: 1px solid var(--color-rule);
+  margin: 0;
+}
+
+/* Page grid: content edges are the grid lines themselves. */
+.container-page {
+  width: min(100% - 2.5rem, 92rem);
+  margin-inline: auto;
+}
+
+/* Full-height vertical hairlines reinforcing the page grid (decorative).
+   Painted above the page canvas but below all content. */
+.page-rules {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.page-rules::before,
+.page-rules::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--color-rule);
+}
+
+.page-rules::before {
+  inset-inline-start: max(1.25rem, calc((100% - 92rem) / 2));
+}
+
+.page-rules::after {
+  inset-inline-end: max(1.25rem, calc((100% - 92rem) / 2));
+}
+
+/* ------------------------------------------------------------------ */
+/*  Interaction & motion                                               */
+/* ------------------------------------------------------------------ */
+
+.link-underline {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 0% 1px;
+  transition: background-size 0.35s ease;
+}
+
+.link-underline:hover,
+.link-underline:focus-visible {
+  background-size: 100% 1px;
+}
+
+.portrait {
+  filter: grayscale(1) contrast(1.06) brightness(1.02);
+}
+
+/* Oversized type crossing the portrait: reads black on paper and
+   inverts over dark areas, staying fully legible. */
+.blend-type {
+  color: #ffffff;
+  mix-blend-mode: difference;
+}
+
+@keyframes editorial-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal {
+  animation: editorial-rise 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.reveal-1 {
+  animation-delay: 0.05s;
+}
+
+.reveal-2 {
+  animation-delay: 0.15s;
+}
+
+.reveal-3 {
+  animation-delay: 0.25s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -13,7 +13,7 @@
 | رابط کاربری | React 19 |
 | زبان | TypeScript (حالت سخت‌گیرانه / `strict`) |
 | استایل | Tailwind CSS 4 + CSS سفارشی (`src/styles/globals.css`) |
-| فونت | `next/font` — Inter (انگلیسی) و Gofteh FaNum Heavy (فارسی، فایل محلی) |
+| فونت | `next/font` — Inter (انگلیسی) و Kahroba (فارسی، فایل‌های محلی `src/assets/kahrobah/`) |
 | رندر | Server Components به‌صورت پیش‌فرض؛ تنها `LanguageSwitcher` کلاینت است |
 | پکیج‌منیجر | Bun |
 
@@ -82,7 +82,7 @@ src/
     globals.css            # توکن‌های طراحی، تایپوگرافی، شبکه
 
   assets/
-    GoftehFaNumWeb-Heavy.woff  # فونت فارسی (Gofteh با اعداد فارسی)
+    kahrobah/                  # خانواده فونت Kahroba (وزن‌های فارسی)
 
 public/
   images/me.png            # تصویر برند (متادیتای OG و داده‌های ساخت‌یافته)

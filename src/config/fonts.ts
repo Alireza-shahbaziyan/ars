@@ -4,7 +4,7 @@ import localFont from "next/font/local";
 /**
  * Central font setup. Applied through CSS variables so that the
  * language-specific typography (see `src/styles/globals.css`) picks
- * Gofteh for Persian and Inter for English automatically.
+ * Kahroba for Persian and Inter for English automatically.
  */
 
 /** English typography (display + body). */
@@ -15,15 +15,23 @@ export const inter = Inter({
   display: "swap",
 });
 
-/** Persian typography — local Gofteh Heavy with Farsi numerals. */
-export const goftehFa = localFont({
-  src: "../assets/GoftehFaNumWeb-Heavy.woff",
-  // Single static face; the declared range prevents synthetic bolding.
-  weight: "400 900",
+/**
+ * Persian typography — Kahroba family (`src/assets/kahrobah/`).
+ * The design's type scale uses weights 400–800, so the five matching
+ * faces (RG / M / SB / B / EB) are loaded instead of the full family.
+ */
+export const kahroba = localFont({
+  src: [
+    { path: "../assets/kahrobah/Kahroba-FD-RG.woff2", weight: "400", style: "normal" },
+    { path: "../assets/kahrobah/Kahroba-FD-M.woff2", weight: "500", style: "normal" },
+    { path: "../assets/kahrobah/Kahroba-FD-SB.woff2", weight: "600", style: "normal" },
+    { path: "../assets/kahrobah/Kahroba-FD-B.woff2", weight: "700", style: "normal" },
+    { path: "../assets/kahrobah/Kahroba-FD-EB.woff2", weight: "800", style: "normal" },
+  ],
   display: "swap",
-  variable: "--font-gofteh-fa",
+  variable: "--font-kahroba",
   fallback: ["Tahoma", "Arial"],
 });
 
 /** Space-separated font variables to place on the root element. */
-export const fontVariables = `${inter.variable} ${goftehFa.variable}`;
+export const fontVariables = `${inter.variable} ${kahroba.variable}`;

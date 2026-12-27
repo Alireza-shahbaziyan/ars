@@ -88,22 +88,40 @@ export const portfolioContent: Record<Locale, PortfolioContent> = {
     },
     projects: {
       heading: "Selected Work",
-      description: "A focused selection of production work.",
+      description: "Selected projects, live on the web.",
       items: [
         {
           index: "01",
           title: "Adagio",
-          subtitle: "E-commerce Platform",
-          technologies: ["Next.js", "TypeScript", "Django", "PostgreSQL"],
-          description:
-            "Designed and developed a modern e-commerce platform focused on fashion and music-inspired clothing.",
-          responsibilities: [
-            "Frontend architecture using Next.js and TypeScript.",
-            "Integration with Django REST APIs.",
-            "SEO architecture and dynamic metadata.",
-            "Product pages and structured data.",
+          category: "E-commerce / Fashion / Lifestyle",
+          description: [
+            "Adagio is a music-inspired fashion e-commerce platform that brings together music, art, and personal style. The platform offers a curated collection of clothing inspired by musicians, albums, and alternative music culture.",
+            "I designed and developed the frontend architecture using Next.js and TypeScript, integrated the application with Django REST APIs, and worked on product experiences, dynamic metadata, SEO architecture, and structured data.",
           ],
-          visualLabel: "E-commerce Platform",
+          technologies: ["Next.js", "TypeScript", "Django", "PostgreSQL"],
+          liveUrl: "https://adagiostyle.ir/",
+        },
+        {
+          index: "02",
+          title: "Jolfa Coffee",
+          category: "E-commerce / Coffee / Wholesale",
+          description: [
+            "Jolfa Coffee is a multilingual digital platform focused on coffee products and wholesale distribution. The website combines an e-commerce experience with editorial content, helping customers explore coffee products, discover relevant information, and engage with the brand.",
+            "The project includes a multilingual experience supporting Persian, English, and Russian, alongside dedicated product and magazine sections.",
+          ],
+          technologies: [],
+          liveUrl: "http://jolfa-coffee.com/",
+        },
+        {
+          index: "03",
+          title: "Healifa",
+          category: "Digital Platform / Health / Beauty",
+          description: [
+            "Healifa is a digital health and beauty information platform designed to make reliable and useful information about healthcare, beauty services, and aesthetic treatments more accessible.",
+            "The platform provides educational content covering health and beauty topics, helping visitors explore different services, understand available treatment options, and make more informed decisions.",
+          ],
+          technologies: [],
+          liveUrl: "https://healifa.com/",
         },
       ],
     },
@@ -262,22 +280,40 @@ export const portfolioContent: Record<Locale, PortfolioContent> = {
     },
     projects: {
       heading: "پروژه‌های منتخب",
-      description: "گزیده‌ای از پروژه‌های اجراشده.",
+      description: "پروژه‌های منتخب؛ زنده و در دسترس روی وب.",
       items: [
         {
           index: "۰۱",
-          title: "Adagio",
-          subtitle: "پلتفرم تجارت الکترونیک",
-          technologies: ["Next.js", "TypeScript", "Django", "PostgreSQL"],
-          description:
-            "طراحی و توسعه پلتفرم مدرن تجارت الکترونیک با تمرکز بر پوشاک الهام‌گرفته از مد و موسیقی.",
-          responsibilities: [
-            "معماری فرانت‌اند با Next.js و TypeScript.",
-            "یکپارچه‌سازی با APIهای REST در Django.",
-            "معماری SEO و متادیتای پویا.",
-            "صفحات محصول و داده‌های ساخت‌یافته.",
+          title: "آداجیو",
+          category: "تجارت الکترونیک / پوشاک / سبک زندگی",
+          description: [
+            "آداجیو یک پلتفرم تجارت الکترونیک در حوزه پوشاک است که با الهام از موسیقی، هنر و فرهنگ آلترناتیو شکل گرفته است. این فروشگاه مجموعه‌ای از پوشاک با طراحی‌های الهام‌گرفته از هنرمندان، آلبوم‌ها و گروه‌های موسیقی ارائه می‌دهد.",
+            "در این پروژه، معماری فرانت‌اند با استفاده از Next.js و TypeScript طراحی و پیاده‌سازی شده و ارتباط با APIهای مبتنی بر Django REST برقرار شده است. همچنین در توسعه تجربه صفحات محصول، متادیتای پویا، معماری سئو و داده‌های ساختاریافته مشارکت داشته‌ام.",
           ],
-          visualLabel: "پلتفرم تجارت الکترونیک",
+          technologies: ["Next.js", "TypeScript", "Django", "PostgreSQL"],
+          liveUrl: "https://adagiostyle.ir/",
+        },
+        {
+          index: "۰۲",
+          title: "جلفا کافی",
+          category: "تجارت الکترونیک / قهوه / فروش عمده",
+          description: [
+            "جلفا کافی یک پلتفرم دیجیتال چندزبانه در حوزه عرضه و فروش عمده قهوه است که با هدف ارائه تجربه‌ای یکپارچه برای معرفی محصولات، دسترسی به اطلاعات و ارتباط با مشتریان طراحی شده است.",
+            "این وب‌سایت علاوه بر بخش فروشگاهی، دارای بخش مجله برای انتشار محتوای تخصصی مرتبط با قهوه است و از سه زبان فارسی، انگلیسی و روسی پشتیبانی می‌کند.",
+          ],
+          technologies: [],
+          liveUrl: "http://jolfa-coffee.com/",
+        },
+        {
+          index: "۰۳",
+          title: "هیلیفا",
+          category: "پلتفرم دیجیتال / سلامت / زیبایی",
+          description: [
+            "هیلیفا یک پلتفرم محتوایی در حوزه سلامت، زیبایی و خدمات درمانی است که با هدف دسترسی آسان‌تر کاربران به اطلاعات کاربردی و تخصصی این حوزه فعالیت می‌کند.",
+            "این پلتفرم با ارائه مطالب آموزشی و معرفی خدمات مرتبط با سلامت و زیبایی، به کاربران کمک می‌کند تا با روش‌های مختلف درمانی و زیبایی آشنا شوند، اطلاعات موردنیاز خود را پیدا کنند و آگاهانه‌تر تصمیم بگیرند.",
+          ],
+          technologies: [],
+          liveUrl: "https://healifa.com/",
         },
       ],
     },

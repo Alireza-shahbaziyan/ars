@@ -40,7 +40,11 @@ export function PortfolioPage({ locale }: PortfolioPageProps) {
           kicker={ui.sectionKickers.experience}
           columns={ui.experienceColumns}
         />
-        <ProjectsSection content={content.projects} kicker={ui.sectionKickers.work} />
+        <ProjectsSection
+          content={content.projects}
+          kicker={ui.sectionKickers.work}
+          ctaLabel={ui.projectCta}
+        />
         <AboutSection content={content.about} kicker={ui.sectionKickers.about} />
         <SkillsSection
           education={content.education}

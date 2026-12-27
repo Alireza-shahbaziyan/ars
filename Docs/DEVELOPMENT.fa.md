@@ -46,10 +46,12 @@ bun run start      # اجرای بیلد تولید
 - **کلاس‌های منطقی** برای سازگاری با RTL: `ps-*` / `pe-*` / `start-*` /
   `end-*` / `border-s` / `text-start`. از `pl-*` / `left-*` / `text-left`
   پرهیز کنید مگر عمداً فیزیکی باشند (مثل `dir="ltr"` موارد خاص).
-- فونت‌ها: انگلیسی از Inter (Google، با `next/font`) و فارسی از فایل محلی
-  `src/assets/GoftehFaNumWeb-Heavy.woff` (با `next/font/local`، متغیر
-  `--font-gofteh-fa`) بارگذاری می‌شوند. انتخاب فونت هر زبان در `globals.css`
-  با سلکتور `html[lang="fa"]` انجام می‌شود؛ در JSX فونت دلخواه اعمال نکنید.
+- فونت‌ها: انگلیسی از Inter (Google، با `next/font`) و فارسی از خانواده محلی
+  Kahroba در `src/assets/kahrobah/` (با `next/font/local`، متغیر `--font-kahroba`)
+  بارگذاری می‌شوند. از خانواده Kahroba فقط وزن‌های موردنیاز مقیاس تایپ
+  (RG=۴۰۰، M=۵۰۰، SB=۶۰۰، B=۷۰۰، EB=۸۰۰) لود می‌شوند، نه همه ۱۹۲ فایل، تا
+  حجم دانلود کم بماند. انتخاب فونت هر زبان در `globals.css` با سلکتور
+  `html[lang="fa"]` انجام می‌شود؛ در JSX فونت دلخواه اعمال نکنید.
 - مقیاس تایپ با کلاس‌های معنایی تعریف شده است:
   `display-hero`، `display-title`، `display-cta`، `display-name`، `display-sub`،
   `body-lg`، `label`. اندازه‌ها با `clamp()` واکنش‌گرا هستند؛ در JSX اندازه فونت

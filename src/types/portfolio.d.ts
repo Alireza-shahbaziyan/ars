@@ -55,12 +55,13 @@ export interface ExperienceContent {
 export interface ProjectData {
   index: string;
   title: string;
-  subtitle: string;
+  category: string;
+  /** Description paragraphs (localized via `Record<Locale, …>`). */
+  description: string[];
+  /** Only technologies verified for the project; may be empty. */
   technologies: string[];
-  description: string;
-  responsibilities: string[];
-  /** Short label displayed inside the CSS visual composition. */
-  visualLabel: string;
+  /** Live website URL. */
+  liveUrl: string;
 }
 
 export interface ProjectsContent {
@@ -174,6 +175,7 @@ export interface UiStrings {
   sectionKickers: SectionKickers;
   experienceColumns: ExperienceColumns;
   contactLabels: ContactLabels;
+  projectCta: string;
   footer: FooterStrings;
   meta: MetaStrings;
 }

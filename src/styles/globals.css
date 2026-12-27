@@ -26,10 +26,10 @@
   --label-tracking: 0.22em;
 }
 
-/* Persian typography — Gofteh, no uppercase, relaxed tracking */
+/* Persian typography — Kahroba, no uppercase, relaxed tracking */
 html[lang="fa"] {
-  --font-display: var(--font-gofteh-fa), Tahoma, sans-serif;
-  --font-body: var(--font-gofteh-fa), Tahoma, sans-serif;
+  --font-display: var(--font-kahroba), Tahoma, sans-serif;
+  --font-body: var(--font-kahroba), Tahoma, sans-serif;
   --display-tracking: -0.012em;
   --display-leading: 1.12;
   --body-leading: 1.95;

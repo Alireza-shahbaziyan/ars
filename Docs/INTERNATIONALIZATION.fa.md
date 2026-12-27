@@ -22,7 +22,7 @@
   (`ps-*`، `pe-*`، `start-*`، `end-*`، `border-s`، `text-start`) تا چیدمان در RTL
   به‌طور خودکار آینه شود.
 - تایپوگرافی فارسی در `src/styles/globals.css` با سلکتور `html[lang="fa"]`
-  جداگانه تنظیم می‌شود: فونت Gofteh (فایل محلی `src/assets/GoftehFaNumWeb-Heavy.woff`)،
+  جداگانه تنظیم می‌شود: فونت Kahroba (فایل‌های محلی در `src/assets/kahrobah/`)،
   فاصله حروف نزدیک‌تر به صفر، ارتفاع
   خط بازتر، و حذف tracking زیاد برچسب‌ها (فارسی حروف بزرگ ندارد).
 - مقادیر LTR مانند شماره تلفن با صفت `dir="ltr"` در `ContactRow` محافظت

@@ -41,6 +41,7 @@ export const uiStrings: Record<Locale, UiStrings> = {
       github: "GitHub",
       location: "Location",
     },
+    projectCta: "Visit Live Website",
     footer: {
       tagline: "Software Engineer — AI Integration",
       rights: "All rights reserved.",
@@ -90,6 +91,7 @@ export const uiStrings: Record<Locale, UiStrings> = {
       github: "گیت‌هاب",
       location: "موقعیت",
     },
+    projectCta: "مشاهده وب‌سایت",
     footer: {
       tagline: "مهندس نرم‌افزار — یکپارچه‌سازی هوش مصنوعی",
       rights: "تمامی حقوق محفوظ است.",

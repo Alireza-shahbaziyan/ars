@@ -1,5 +1,10 @@
+import type { Viewport } from "next";
 import { fontVariables } from "@/config/fonts";
 import "@/styles/globals.css";
+
+export const viewport: Viewport = {
+  themeColor: "#03203D",
+};
 
 /**
  * Persian root layout — default language (`/`), RTL.

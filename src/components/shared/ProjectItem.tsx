@@ -30,7 +30,7 @@ export function ProjectItem({ item }: ProjectItemProps) {
 
         <ul className="mt-8 flex flex-wrap gap-2">
           {item.technologies.map((technology) => (
-            <li key={technology} className="label border border-rule px-3 py-1.5">
+            <li key={technology} className="label bg-surface px-3 py-1.5 text-on-surface">
               {technology}
             </li>
           ))}

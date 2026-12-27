@@ -56,7 +56,7 @@ export function LanguageSwitcher({ locale, strings }: LanguageSwitcherProps) {
     <details ref={detailsRef} className="group relative">
       <summary
         aria-label={`${strings.label} — ${strings[locale]}`}
-        className="label flex cursor-pointer list-none items-center gap-2 border border-rule px-3 py-2 transition-colors hover:border-ink [&::-webkit-details-marker]:hidden"
+        className="label flex cursor-pointer list-none items-center gap-2 border border-rule px-3 py-2 transition-colors hover:border-accent [&::-webkit-details-marker]:hidden"
       >
         <span>{strings[locale]}</span>
         <svg
@@ -68,14 +68,14 @@ export function LanguageSwitcher({ locale, strings }: LanguageSwitcherProps) {
         </svg>
       </summary>
 
-      <ul className="absolute end-0 top-full z-50 mt-1 min-w-full border border-rule bg-paper">
+      <ul className="absolute end-0 top-full z-50 mt-1 min-w-full border border-rule bg-surface text-on-surface">
         {locales.map((option) => (
           <li key={option}>
             <a
               href={localeRoutes[option]}
               onClick={(event) => onOptionClick(event, option)}
               aria-current={option === locale ? "true" : undefined}
-              className="label flex items-center gap-2 whitespace-nowrap px-3 py-2 transition-colors hover:bg-ink hover:text-paper"
+              className="label flex items-center gap-2 whitespace-nowrap px-3 py-2 transition-colors hover:bg-on-surface hover:text-surface"
             >
               <span aria-hidden className={option === locale ? "opacity-100" : "opacity-0"}>
                 ●

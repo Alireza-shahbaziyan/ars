@@ -5,12 +5,16 @@
 /* ------------------------------------------------------------------ */
 
 @theme {
-  --color-paper: #ffffff;
-  --color-ink: #0a0a0a;
-  --color-muted: #6f6f6f;
-  --color-faint: #9a9a9a;
-  --color-rule: #e6e6e6;
-  --color-rule-strong: #cfcfcf;
+  /* Palette — deep navy canvas, medium-blue surfaces, red accents */
+  --color-paper: #03203d;
+  --color-ink: #ffffff;
+  --color-surface: #639cc5;
+  --color-on-surface: #03203d;
+  --color-accent: #eb2f33;
+  --color-muted: #639cc5;
+  --color-faint: rgba(255, 255, 255, 0.62);
+  --color-rule: rgba(99, 156, 197, 0.28);
+  --color-rule-strong: rgba(99, 156, 197, 0.55);
 }
 
 :root {
@@ -54,12 +58,12 @@ body {
 }
 
 ::selection {
-  background: var(--color-ink);
-  color: var(--color-paper);
+  background: var(--color-accent);
+  color: var(--color-ink);
 }
 
 :focus-visible {
-  outline: 2px solid var(--color-ink);
+  outline: 2px solid var(--color-accent);
   outline-offset: 3px;
 }
 
@@ -78,6 +82,12 @@ a {
   line-height: var(--display-leading);
   font-weight: 700;
   text-wrap: balance;
+}
+
+/* Primary headings (H1, H2) carry the accent color */
+h1.display,
+h2.display {
+  color: var(--color-accent);
 }
 
 .display-hero {
@@ -191,13 +201,6 @@ html[lang="fa"] .label {
 
 .portrait {
   filter: grayscale(1) contrast(1.06) brightness(1.02);
-}
-
-/* Oversized type crossing the portrait: reads black on paper and
-   inverts over dark areas, staying fully legible. */
-.blend-type {
-  color: #ffffff;
-  mix-blend-mode: difference;
 }
 
 @keyframes editorial-rise {

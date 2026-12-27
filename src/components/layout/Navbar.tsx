@@ -32,7 +32,7 @@ export function Navbar({ locale, ui }: NavbarProps) {
             aria-label={ui.monogramAria}
             className="order-1 justify-self-start md:justify-self-center"
           >
-            <span className="display text-xl font-extrabold tracking-[0.14em]">AS</span>
+            <span className="display text-xl font-extrabold tracking-[0.14em] text-accent">AS</span>
           </Link>
 
           <div className="order-1 justify-self-end md:order-none">

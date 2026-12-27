@@ -27,7 +27,7 @@ export function ExperienceRow({ item, columns }: ExperienceRowProps) {
         <p className="label text-faint lg:hidden">{columns.contributions}</p>
         <ul className="mt-1 space-y-2.5">
           {item.contributions.map((contribution) => (
-            <li key={contribution} className="flex gap-3">
+            <li key={contribution} className="flex gap-3 px-4">
               <span aria-hidden className="mt-3 h-px w-4 shrink-0 bg-rule-strong" />
               <span>{contribution}</span>
             </li>

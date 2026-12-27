@@ -22,7 +22,7 @@ export function ExpertiseSection({ content, kicker }: ExpertiseSectionProps) {
         {content.items.map((item) => (
           <li
             key={item.index}
-            className="border-t border-rule pt-5 xl:border-t-0 xl:border-s xl:ps-6"
+            className="border-t border-rule pt-5 xl:border-t-0 xl:border-s xl:ps-6 px-4"
           >
             <p className="label text-faint">{item.index}</p>
             <h3 className="display display-sub mt-3">{item.title}</h3>

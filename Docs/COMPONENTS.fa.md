@@ -89,7 +89,7 @@ app/(en)/en/page.tsx ─┴─→ PortfolioPage.tsx
 ## ترکیب تایپوگرافیک هیرو (`HeroComposition`)
 
 - نام بزرگ در دو سطر (`nameFirst` / `nameLast`) با تایپ نمایشی `display-hero` و
-  رنگ لهجه (`--color-accent`، قرمز) — از قانون سراسری `h1.display, h2.display`.
+  رنگ اصلی متن (`--color-ink`، `#1B1B19`) — از قانون سراسری `h1.display, h2.display`.
 - متن نام روی شبکه صفحه می‌نشیند و در هر دو زبان (RTL/LTR) به‌صورت خودکار
   آینه می‌شود؛ خطوط شبکه صفحه با `z-index: -1` پشت محتوا رسم می‌شوند.
 - تصویر `public/images/me.png` در حال حاضر در بدنه صفحه استفاده نمی‌شود و فقط

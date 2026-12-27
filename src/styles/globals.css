@@ -5,20 +5,20 @@
 /* ------------------------------------------------------------------ */
 
 @theme {
-  /* Palette — deep navy canvas, medium-blue surfaces, red accents */
-  --color-paper: #03203d;
-  --color-ink: #ffffff;
-  --color-surface: #639cc5;
-  --color-on-surface: #03203d;
-  --color-accent: #eb2f33;
-  --color-muted: #639cc5;
-  --color-faint: rgba(255, 255, 255, 0.62);
-  --color-rule: rgba(99, 156, 197, 0.28);
-  --color-rule-strong: rgba(99, 156, 197, 0.55);
+  /* Palette — monochrome Swiss editorial */
+  --color-paper: #ffffff;
+  --color-ink: #1b1b19;
+  --color-accent: #030303;
+  --color-muted: #60605e;
+  --color-faint: #60605e;
+  --color-rule: #d1d1d0;
+  --color-rule-strong: #030303;
+  --color-surface: #f4f5f4;
+  --color-on-surface: #1b1b19;
 }
 
 :root {
-  --font-display: var(--font-inter-tight), "Helvetica Neue", Arial, sans-serif;
+  --font-display: var(--font-inter), "Helvetica Neue", Arial, sans-serif;
   --font-body: var(--font-inter), "Helvetica Neue", Arial, sans-serif;
   --display-tracking: -0.035em;
   --display-leading: 0.9;
@@ -26,10 +26,10 @@
   --label-tracking: 0.22em;
 }
 
-/* Persian typography — Vazirmatn, no uppercase, relaxed tracking */
+/* Persian typography — Gofteh, no uppercase, relaxed tracking */
 html[lang="fa"] {
-  --font-display: var(--font-vazirmatn), Tahoma, sans-serif;
-  --font-body: var(--font-vazirmatn), Tahoma, sans-serif;
+  --font-display: var(--font-gofteh-fa), Tahoma, sans-serif;
+  --font-body: var(--font-gofteh-fa), Tahoma, sans-serif;
   --display-tracking: -0.012em;
   --display-leading: 1.12;
   --body-leading: 1.95;
@@ -59,7 +59,7 @@ body {
 
 ::selection {
   background: var(--color-accent);
-  color: var(--color-ink);
+  color: var(--color-paper);
 }
 
 :focus-visible {
@@ -84,10 +84,10 @@ a {
   text-wrap: balance;
 }
 
-/* Primary headings (H1, H2) carry the accent color */
+/* Primary headings (H1, H2) stay dark and prominent */
 h1.display,
 h2.display {
-  color: var(--color-accent);
+  color: var(--color-ink);
 }
 
 .display-hero {

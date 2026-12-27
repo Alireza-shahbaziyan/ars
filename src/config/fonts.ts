@@ -1,30 +1,29 @@
-import { Inter, Inter_Tight, Vazirmatn } from "next/font/google";
+import { Inter } from "next/font/google";
+import localFont from "next/font/local";
 
 /**
  * Central font setup. Applied through CSS variables so that the
- * language-specific typography (see `src/styles/globals.css`) can pick
- * between the Latin display family and the Persian family automatically.
+ * language-specific typography (see `src/styles/globals.css`) picks
+ * Gofteh for Persian and Inter for English automatically.
  */
-export const interTight = Inter_Tight({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-  variable: "--font-inter-tight",
-  display: "swap",
-});
 
+/** English typography (display + body). */
 export const inter = Inter({
   subsets: ["latin"],
-  weight: ["400", "500", "600"],
+  weight: ["400", "500", "600", "700", "800"],
   variable: "--font-inter",
   display: "swap",
 });
 
-export const vazirmatn = Vazirmatn({
-  subsets: ["arabic", "latin"],
-  weight: ["300", "400", "500", "600", "700", "800"],
-  variable: "--font-vazirmatn",
+/** Persian typography — local Gofteh Heavy with Farsi numerals. */
+export const goftehFa = localFont({
+  src: "../assets/GoftehFaNumWeb-Heavy.woff",
+  // Single static face; the declared range prevents synthetic bolding.
+  weight: "400 900",
   display: "swap",
+  variable: "--font-gofteh-fa",
+  fallback: ["Tahoma", "Arial"],
 });
 
 /** Space-separated font variables to place on the root element. */
-export const fontVariables = `${interTight.variable} ${inter.variable} ${vazirmatn.variable}`;
+export const fontVariables = `${inter.variable} ${goftehFa.variable}`;

@@ -3,7 +3,7 @@ import { fontVariables } from "@/config/fonts";
 import "@/styles/globals.css";
 
 export const viewport: Viewport = {
-  themeColor: "#03203D",
+  themeColor: "#FFFFFF",
 };
 
 /**

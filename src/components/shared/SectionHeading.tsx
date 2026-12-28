@@ -27,7 +27,7 @@ export function SectionHeading({
         </p>
       </div>
       <div className="md:col-span-9">
-        <h2 id={id} className="display display-title">
+        <h2 id={id} className="display display-title ">
           {title}
         </h2>
         {description ? (

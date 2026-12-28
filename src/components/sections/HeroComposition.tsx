@@ -15,10 +15,10 @@ export function HeroComposition({ hero }: HeroCompositionProps) {
         id="hero-title"
         className="display display-hero row-start-1 col-start-1 self-center uppercase"
       >
-        <span className="relative z-20 block">
+        <span className="relative z-20 block text-accent">
           {hero.nameFirst}
         </span>
-        <span className="relative z-20 block">
+        <span className="relative z-20 block ">
           {hero.nameLast}
         </span>
       </h1>
